@@ -10,7 +10,7 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |4|do you want the device to shoot the ball and also to collect the balls|Just shoot|Function|
 |5|What type of power source should be used for both machines?|Charging|Objective|
 |6|what all features do youl need either then these features?|Addition of cooling system|Function|
-|7|what colour do youll want the device to be ?|Black|
+|7|what colour do youll want the device to be ?|Black|Objective|
 |8|upto what range do youll want the following device to cost?|3000-4000|Constraint|
 |9|what is the capacity of the balls do youll want us to insert in the device?|50|Constriant|
 |10|Do youll want the device to keep moving while shooting or tobe placed at the same postion?|It should be placed at the same position|Objective|
