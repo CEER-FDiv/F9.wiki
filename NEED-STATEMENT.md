@@ -25,3 +25,26 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |18|Do you want the machine to be for commercial or personel use?|Commercial and personal|Objective|
 |19|What should be the approximate noise level?|30-40 Decibels|Constraint|
 |20|What is the expected lifespan of the machine?|3-4 years|Constraint|
+
+##2.2 Basic survey and requirements
+|SR.NO|Observation from survey|Requirements|
+|-----|-----------------------|------------|
+|01|Machine|it should be semi automatic|
+|02|Power source|charging|
+|03|Colour of machine|Black|
+|04|Position|it should be placed at the same position|
+|05|if no balls in machine|Sensor or machnism to delect it|
+|06|Varitions of ball while shoting|yes|
+|07|Water resistance|yes|
+
+## 2.3 Identifying Clients Objectives:
+Prepare a list of Design Objectives.
+|SR.NO|Objectives|
+|-----|----------|
+|01|Machine should be semi automatic|
+|02|Machine should be chargable||
+|03|Machine should be black in colour|
+|04|Machine should be placed at same position|
+|05|Machine should have sensor or machnism to detect when there is no ball|
+|06|Machine should have varition of balls while shoting|
+|07|Machine should be water resistance|
