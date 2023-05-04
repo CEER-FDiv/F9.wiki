@@ -26,7 +26,7 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |19|What should be the approximate noise level?|30-40 Decibels|Constraint|
 |20|What is the expected lifespan of the machine?|3-4 years|Constraint|
 
-##2.2 Basic survey and requirements
+## 2.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
 |01|Machine|it should be semi automatic|
