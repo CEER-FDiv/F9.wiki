@@ -15,7 +15,7 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |8|upto what range do youll want the following device to cost?|3000-4000|Constraint|
 |9|what is the capacity of the balls do youll want us to insert in the device?|50|Constriant|
 |10|Do youll want the device to keep moving while shooting or tobe placed at the same postion?|It should be placed at the same position|Objective|
-|11| What features should the table tennis ball launcher machine have to make it easy to clean?|Removable parts and clear and concise instructions|Function|
+|11| What features should the table tennis ball launcher machine have to make it easy to clean?|Removable parts and clear and conciseinstructions|Function|
 |12|What feature should the table tennis ball launcher machine have to detect if there are no balls in the machine|Sensor or mechanism to detect it|Objective|
 |13|Should the launching speed of the table tennis ball launcher machine be adjustable?|Adjustable speed|Function|
 |14|Do you want the variations of the balls while shooting?|yes,if it is possible|Objective|
