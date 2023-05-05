@@ -26,7 +26,7 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |19|What should be the approximate noise level?|30-40 Decibels|Constraint|
 |20|What is the expected lifespan of the machine?|3-4 years|Constraint|
 
-## 2.2 Basic survey and requirements
+## 1.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
 |01|Machine|it should be semi automatic|
@@ -37,7 +37,7 @@ A indoor/outdoor sports complex from Hubli requires smart equipment to use while
 |06|Varitions of ball while shoting|yes|
 |07|Water resistance|yes|
 
-## 2.3 Identifying Clients Objectives:
+## 1.3 Identifying Clients Objectives:
 Prepare a list of Design Objectives.
 |SR.NO|Objectives|
 |-----|----------|
@@ -48,3 +48,28 @@ Prepare a list of Design Objectives.
 |05|Machine should have sensor or machnism to detect when there is no ball|
 |06|Machine should have varition of balls while shoting|
 |07|Machine should be water resistance|
+
+## 1.4 Identify constraints
+*Step 1:Prepare a list of design constraints*
+|Sl.No|Constraints|
+|-----|-----------|
+|01|Maximum size of the device should be|
+|02|The cost of the device should be between 3000 and 4000|
+|03|The machine should be able to store 50 balls|
+|04|The machine should be able to launch 10-12 balls per minute|
+|05|Maximum noise level produced by the machine should be below 30-40 decibels|
+|06|The device should last at least 3-4 years|
+
+
+### Problem definition version 1.2 :-
+## 1.5 Establish Functions
+*Step 1:Prepare a list of design functions*
+|Sl.No|Functions|
+|-----|---------|
+|01|The device should be able to shoot the ball|
+|02|The device should be able to cool automatically on heating|
+|03|The parts of the device should be removable|
+|04|The speed of the bowl should be adjustable|
+## Problem Definition
+<br>
+Design a semi-automatic cricket ball shooting machine that can accurately and consistently shoot cricket balls with a user-friendly interface. The machine must not exceed the volume of 5 cubic feet, should be able to shoot at least twelve balls per minute, the budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously. The machine should indicate the user after shooting a ball and should not shoot a ball if there are no balls in the machine. It should be able to hold a minimum of 50 cricket balls at a time, and the shooting speed should be adjustable. Additionally, the machine should be portable and hygienic, and easy to clean..
