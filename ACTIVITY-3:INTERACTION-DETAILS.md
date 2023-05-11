@@ -1,0 +1,18 @@
+**INTERACTION DETAILS**
+|BALL LAUNCHING|ELOCRONIC|MOVABILITY|OUTER BODY|
+|--------------|---------|----------|----------|
+|SPATIAL|
+|DATA|
+|MATERIAL|
+
+|ELECTRONIC|A|B|C|
+|----------|-|-|-|
+|SPATIAL|
+|DATA|
+|MATERIAL|
+
+|SUB|A|B|C|
+|---|-|-|-|
+|SPATIAL|
+|DATA|
+|MATERIAL|
