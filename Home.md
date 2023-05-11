@@ -5,5 +5,5 @@
 |--|----|------|-------|-----|---------|
 |01|Diya burji| cs|singing|
 |02|Gayathri Dandgal|cs|Dancing|
-|03|Atarav Shirgurkar|cs|Coding|02FE22BCS024|
+|03|Atarav Shirgurkar|cs|Coding||02FE22BCS024|
 |04|Rohan Patil|Ec|Sports||02FE22BEC069
