@@ -1,6 +1,6 @@
 
 ### TEAM:F9
-### MENTORS NAME:Tushar Birje
+### MENTORS NAME:Prof.Tushar Birje
 |SI| Name| Branch| Hobbies|PHOTO|SRN NUMBER|PHONE NO|
 |--|----|------|-------|-----|---------|-------------|
 |01|Diya burji|CS|Singing|<img src="https://github.com/CEER-FDiv/F9/blob/main/WhatsApp%20Image%202023-05-18%20at%2022.58.46.jpg" height=150px width=150px/>|02FE22BCS036|7676373777|
